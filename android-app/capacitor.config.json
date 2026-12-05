@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.swowanders.elevens",
+  "appName": "Elfer raus!",
+  "webDir": "www",
+  "backgroundColor": "#0A0D0C",
+  "android": {
+    "allowMixedContent": false
+  }
+}
